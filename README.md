@@ -83,5 +83,4 @@ Ranking top customers by total sales volume:
 ## 📞 Connect with Me
 * **GitHub:** [Mamdo0uh](https://github.com/Mamdo0uh)
 * **LinkedIn:** [Mohammed_Mamdouh](https://www.linkedin.com/in/mohammed-mamdouh-986976224/)
-* **Email:** [your.email@example.com](mailto:your.email@example.com)
-* **Portfolio / Website:** [https://your-portfolio-link.com](https://your-portfolio-link.com)
+* **Email:** [mamdouhd845@gmail.com](mailto:mamdouhd845@gmail.com)
