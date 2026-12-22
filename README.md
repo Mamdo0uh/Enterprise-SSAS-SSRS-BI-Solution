@@ -45,22 +45,22 @@ The solution follows a layered SQL Server → SSAS Tabular → SSRS reporting fl
 ### 1. SSAS Tabular Data Grid
 Sample fact rows and model-level summary totals inside `Model.bim`:
 
-![SSAS Tabular Grid](SSRS/Screenshots/SSAS_Tabular_Screen.png)
+![SSAS Tabular Grid](Screenshots/SSAS_Tabular_Screen.png)
 
 ### 2. SSAS Measures & KPIs
 Measures organized in the Tabular model (`Total Sales`, `Total Cost`, `Gross Profit`, `Margin %`, `Orders`, `Avg Price`, `Distinct Customers`, `Distinct Products`, `Total Qty`):
 
-![SSAS Measures](SSRS/Screenshots/SSAS_Measures.png)
+![SSAS Measures](Screenshots/SSAS_Measures.png)
 
 ### 3. Branch & Regional Performance Report
 Regional and branch breakdown comparing revenue, gross profit, margin percentage, and top-performing branches:
 
-![Branch Report](SSRS/Screenshots/Branch_Reportt.png)
+![Branch Report](Screenshots/Branch_Reportt.png)
 
 ### 4. Customer Sales Report
 Ranking top customers by total sales volume:
 
-![Customers Report](SSRS/Screenshots/Customers_Report.png)
+![Customers Report](Screenshots/Customers_Report.png)
 
 ---
 
